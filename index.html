@@ -304,6 +304,8 @@
 @media(max-width:560px){.kgrid.k4{grid-template-columns:1fr;}}
 /* iPhone: fields under 16px make Safari zoom in while typing — keep them at 16px on phones (!important beats inline styles) */
 @media (max-width:768px){input,select,textarea{font-size:16px!important}}
+/* NVIDIA Inception member badge (colours/proportions untouched, per NVIDIA brand rules) */
+.nv-member{display:flex;align-items:center;justify-content:center;gap:16px;margin:26px auto 8px;flex-basis:100%;width:100%}.nv-lbl{font-size:13px;font-weight:700;opacity:.75}.nv-member img{height:56px;width:auto;display:block}.nv-legal{text-align:center;font-size:11px;opacity:.6;line-height:1.5;max-width:720px;margin:6px auto 18px;flex-basis:100%;width:100%}
 </style>
 </head>
 <body>
@@ -875,6 +877,7 @@
         </div>
       </div>
     </div>
+    <div class="nv-member"><span class="nv-lbl" data-lang="en">Member of</span><span class="nv-lbl" data-lang="fr">Membre de</span><span class="nv-lbl" data-lang="es">Miembro de</span><img src="/nvidia-inception.svg" width="150" height="65" alt="NVIDIA Inception Program" loading="lazy"/></div><p class="nv-legal">NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.</p>
     <div class="foot-bot">© 2026 Kuabo, Inc. <span data-lang="en">Made for those brave enough to move.</span><span data-lang="fr">Fait pour ceux qui osent bouger.</span><span data-lang="es">Hecho para quienes se atreven a moverse.</span></div>
   </div>
 </footer>
