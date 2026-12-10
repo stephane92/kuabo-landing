@@ -302,6 +302,8 @@
 .kgrid.k4{grid-template-columns:repeat(4,1fr);}
 @media(max-width:980px){.kgrid.k4{grid-template-columns:1fr 1fr;}}
 @media(max-width:560px){.kgrid.k4{grid-template-columns:1fr;}}
+/* iPhone: fields under 16px make Safari zoom in while typing — keep them at 16px on phones (!important beats inline styles) */
+@media (max-width:768px){input,select,textarea{font-size:16px!important}}
 </style>
 </head>
 <body>
