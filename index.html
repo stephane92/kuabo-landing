@@ -306,9 +306,35 @@
 @media (max-width:768px){input,select,textarea{font-size:16px!important}}
 /* NVIDIA Inception member badge (colours/proportions untouched, per NVIDIA brand rules) */
 .nv-member{display:flex;align-items:center;justify-content:center;gap:16px;margin:26px auto 8px;flex-basis:100%;width:100%}.nv-lbl{font-size:13px;font-weight:700;opacity:.75}.nv-member img{height:56px;width:auto;display:block}.nv-legal{text-align:center;font-size:11px;opacity:.6;line-height:1.5;max-width:720px;margin:6px auto 18px;flex-basis:100%;width:100%}
+
+/* eSIM: top banner + "arrive connected" section (15/12/2026) */
+.esim-bar{background:#e8b84b;color:#0b1526;font-family:'Nunito',sans-serif}
+.esim-bar .wrap{display:flex;align-items:center;justify-content:center;gap:14px;min-height:48px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;text-align:center}
+.esim-bar b{font-weight:900;font-size:15px}.esim-bar small{font-size:12.5px;font-weight:700;opacity:.8}
+.esim-bar a{background:#0b1526;color:#fff;font-weight:900;font-size:13.5px;border-radius:999px;padding:7px 16px;text-decoration:none;white-space:nowrap}
+.esim-s{background:linear-gradient(180deg,#fffaf0,#fff3d6);color:#0b1526;padding:80px 0;border-bottom:1px solid #f3dfae}
+.esim-in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.esim-s .tag{display:inline-block;background:#0b1526;border:0;color:#e8b84b;font-size:12.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:7px 16px;border-radius:100px;margin-bottom:18px}
+.esim-s h2{color:#0b1526;font-size:clamp(30px,3.8vw,46px);font-weight:900;line-height:1.12;margin-bottom:14px}.esim-s h2 span{color:#c9962a}.esim-s p.l{color:#5b6a82;font-size:17px;line-height:1.6;max-width:560px}
+.esim-pts{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}.esim-pts li{display:flex;gap:12px;font-size:15.5px;line-height:1.5;color:#22324f}.esim-pts li b{color:#0b1526}
+.esim-pts li:before{content:"✓";flex:none;width:24px;height:24px;border-radius:12px;background:#0b1526;color:#e8b84b;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px}
+.esim-prix{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:26px 0 8px}
+.esim-prix div{background:#fff;border:1px solid #f0e2bd;box-shadow:0 6px 18px rgba(11,21,38,.06);border-radius:16px;padding:12px 10px;text-align:center}
+.esim-prix small{display:block;color:#5b6a82;font-size:12px;font-weight:700}.esim-prix b{display:block;font-size:20px;font-weight:900;color:#0b1526;margin-top:2px}
+.esim-art img{width:100%;max-width:460px;display:block;margin:0 auto}
+.esim-note{color:#5b6a82;font-size:12.5px;margin-top:14px}
+@media(max-width:900px){.esim-in{grid-template-columns:1fr}.esim-art{order:-1}.esim-art img{max-width:300px}.esim-prix{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.esim-bar small{display:none}.esim-prix{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
+
+<!-- eSIM BANNER -->
+<div class="esim-bar"><div class="wrap">
+  <b>📶 <span data-lang="en">Land connected: your eSIM, internet from the moment you arrive</span><span data-lang="fr">Arrivez connecté : votre eSIM, internet dès l'atterrissage</span><span data-lang="es">Llegue conectado: su eSIM, internet desde el aterrizaje</span></b>
+  <small><span data-lang="en">Connectivity provided by partner local carriers.</span><span data-lang="fr">Connexion assurée par des opérateurs locaux partenaires.</span><span data-lang="es">Conexión proporcionada por operadores locales asociados.</span></small>
+  <a href="https://esim.kuabo.co"><span data-lang="en">See the plans →</span><span data-lang="fr">Voir les forfaits →</span><span data-lang="es">Ver los planes →</span></a>
+</div></div>
 
 <!-- NAV -->
 <header class="nav">
@@ -370,6 +396,34 @@
     <div class="t"><b>100%</b> <span data-lang="en">free</span><span data-lang="fr">gratuit</span><span data-lang="es">gratis</span></div>
   </div>
 </div>
+
+<!-- eSIM SECTION -->
+<section class="esim-s" id="esim">
+  <div class="wrap esim-in">
+    <div>
+      <span class="tag">📶 eSIM Kuabo</span>
+      <div data-lang="en"><h2>Internet <span>from the moment you land</span></h2><p class="l">Going home for the holidays, travelling, moving abroad? Install your eSIM before you leave. When the plane lands, you are online: call your family, order a ride, find your way.</p></div>
+      <div data-lang="fr"><h2>Internet <span>dès l'atterrissage</span></h2><p class="l">Vous rentrez au pays pour les fêtes, vous voyagez, vous vous installez à l'étranger ? Installez votre eSIM avant de partir. À l'arrivée, vous êtes connecté : appeler la famille, commander un taxi, trouver votre chemin.</p></div>
+      <div data-lang="es"><h2>Internet <span>desde el aterrizaje</span></h2><p class="l">¿Vuelve a casa por las fiestas, viaja o se muda al extranjero? Instale su eSIM antes de salir. Al aterrizar, ya está conectado: llamar a la familia, pedir un taxi, encontrar su camino.</p></div>
+      <ul class="esim-pts">
+        <li><span data-lang="en"><b>No queue at the airport</b>, no physical SIM card to buy on arrival.</span><span data-lang="fr"><b>Pas de file à l'aéroport</b>, pas de carte SIM à acheter en arrivant.</span><span data-lang="es"><b>Sin filas en el aeropuerto</b>, sin tarjeta SIM que comprar al llegar.</span></li>
+        <li><span data-lang="en"><b>Clear prices</b>, paid once. No subscription, no surprise.</span><span data-lang="fr"><b>Des prix clairs</b>, payés une fois. Pas d'abonnement, pas de surprise.</span><span data-lang="es"><b>Precios claros</b>, pagados una vez. Sin suscripción, sin sorpresas.</span></li>
+        <li><span data-lang="en"><b>Your phone number stays</b>: the eSIM only adds internet.</span><span data-lang="fr"><b>Votre numéro reste le même</b> : l'eSIM ajoute seulement internet.</span><span data-lang="es"><b>Su número no cambia</b>: la eSIM solo añade internet.</span></li>
+        <li><span data-lang="en"><b>The same account as the Kuabo app</b>: your eSIM is waiting for you there.</span><span data-lang="fr"><b>Le même compte que l'appli Kuabo</b> : votre eSIM vous y attend.</span><span data-lang="es"><b>La misma cuenta que la app Kuabo</b>: su eSIM le espera allí.</span></li>
+      </ul>
+      <div class="esim-prix">
+        <div><small><span data-lang="en">Benin</span><span data-lang="fr">Bénin</span><span data-lang="es">Benín</span></small><b>9,90 $</b></div>
+        <div><small><span data-lang="en">Côte d'Ivoire</span><span data-lang="fr">Côte d'Ivoire</span><span data-lang="es">Costa de Marfil</span></small><b>9 $</b></div>
+        <div><small><span data-lang="en">Senegal</span><span data-lang="fr">Sénégal</span><span data-lang="es">Senegal</span></small><b>6 $</b></div>
+        <div><small><span data-lang="en">France</span><span data-lang="fr">France</span><span data-lang="es">Francia</span></small><b>4 $</b></div>
+        <div><small><span data-lang="en">USA</span><span data-lang="fr">États-Unis</span><span data-lang="es">EE. UU.</span></small><b>4 $</b></div>
+      </div>
+      <p class="esim-note"><span data-lang="en">From, 1 GB. 199 destinations. Payment in US dollars.</span><span data-lang="fr">À partir de, 1 Go. 199 destinations. Paiement en dollars US.</span><span data-lang="es">Desde, 1 GB. 199 destinos. Pago en dólares estadounidenses.</span></p>
+      <p style="margin-top:22px"><a class="btn" href="https://esim.kuabo.co"><span data-lang="en">Get my eSIM →</span><span data-lang="fr">Avoir mon eSIM →</span><span data-lang="es">Obtener mi eSIM →</span></a></p>
+    </div>
+    <div class="esim-art"><img src="/esim-hero.png" alt=""/></div>
+  </div>
+</section>
 
 <!-- MEET KUA -->
 <section class="s" id="kua">
