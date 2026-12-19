@@ -556,11 +556,6 @@ window.setL = function(l) {
   s('resTt',({en:'Travel',fr:'Voyage',es:'Viajes'})[l]);
   s('resTd',({en:'Flights, hotels, eSIM, car & more — plan and book your whole trip.',fr:'Vols, hôtels, eSIM, voiture & plus — prépare et réserve tout ton voyage.',es:'Vuelos, hoteles, eSIM, coche y más — planea y reserva todo tu viaje.'})[l]);
   s('resTc',({en:'Discover travel →',fr:'Découvrir le voyage →',es:'Descubrir viajes →'})[l]);
-  // Encart fondateur
-  s('fsEyebrow',({en:'Behind Kuabo',fr:'Derrière Kuabo',es:'Detrás de Kuabo'})[l]);
-  s('fsH2',({en:'The people behind Kuabo. A mission for 281M movers.',fr:'L\'équipe derrière Kuabo. Une mission pour 281M de movers.',es:'El equipo detrás de Kuabo. Una misión para 281M de movers.'})[l]);
-  s('fsP',({en:'Stéphane Adannou, born in Bénin, designed and coded Kuabo from the first line to the App Store. Gabriela Uebbing, co-founder, leads operations and growth.',fr:'Stéphane Adannou, né au Bénin, a conçu et codé Kuabo de la première ligne jusqu\'à l\'App Store. Gabriela Uebbing, cofondatrice, dirige les opérations et la croissance.',es:'Stéphane Adannou, nacido en Benín, diseñó y programó Kuabo desde la primera línea hasta la App Store. Gabriela Uebbing, cofundadora, dirige las operaciones y el crecimiento.'})[l]);
-  s('fsLink',({en:'Meet the team →',fr:'Découvrir l\'équipe →',es:'Conoce al equipo →'})[l]);
   // Bandeau + section Kua (agent IA) + Partenaires (Kuabo Partner) — 30/09/2026
   s('kxNv',({en:'NEW',fr:'NOUVEAU',es:'NUEVO'})[l]);
   s('kxBand',({en:'Kua, your AI agent, is now on iPhone.',fr:'Kua, votre agent IA, est disponible sur iPhone.',es:'Kua, tu agente de IA, ya está en iPhone.'})[l]);

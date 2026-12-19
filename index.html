@@ -282,24 +282,32 @@
 .kp-b1{background:var(--gold);color:var(--navy);}
 .kp-b2{color:var(--navy);border:1.5px solid var(--navy);}
 .kp-b1:hover,.kp-b2:hover{transform:translateY(-2px);}
-.founder-strip{background:#fff;padding:64px 20px;}
-.fs-inner{max-width:920px;margin:0 auto;display:flex;align-items:center;gap:36px;}
-.fs-photo{width:150px;height:150px;display:block;border-radius:22px;object-fit:cover;object-position:50% 15%;border:3px solid var(--border);box-shadow:0 6px 0 var(--border);transition:transform .16s;}
-.fs-photo:hover{transform:translateY(-3px);}
-.fs-eyebrow{font-family:'Nunito',sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-dk);margin-bottom:10px;}
-.fs-h2{font-family:'Nunito',sans-serif;font-weight:900;font-size:clamp(22px,3.4vw,32px);color:var(--navy);line-height:1.1;letter-spacing:-.8px;}
-.fs-p{font-size:15.5px;color:var(--muted);margin-top:12px;line-height:1.6;font-weight:600;max-width:52ch;}
-.fs-link{display:inline-block;margin-top:16px;font-family:'Nunito',sans-serif;font-weight:900;font-size:15px;color:var(--gold-dk);text-decoration:none;}
-.fs-link:hover{color:var(--gold);}
 
 @media(max-width:860px){.kx-in{grid-template-columns:1fr;gap:40px;}.kx-six{grid-template-columns:1fr;}.kx{padding:60px 18px;}.kx-scene{height:620px;max-width:380px;width:100%;margin:0 auto;}.kx-ph.p2{display:none;}.kx-ph.p1{left:50%;right:auto;top:0;transform:translateX(-50%);}.kx-notif{left:0;top:auto;bottom:20px;}.kx-rond{right:0;bottom:0;width:150px;height:150px;}}
 @media(max-width:860px){.kp-et,.kp-duo{grid-template-columns:1fr;}.kp{padding:60px 18px;}}
-@media(max-width:640px){.fs-inner{flex-direction:column;text-align:center;gap:22px;}.fs-p{margin-left:auto;margin-right:auto;}.fs-photo{width:130px;height:130px;}}
-.kx h2,.kp h2,.fs-h2{letter-spacing:-.5px;}
+.tm{background:var(--navy);color:#fff;padding:88px 0;}
+.tm-in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:56px;align-items:center;}
+.tm h2{font-family:'Nunito',sans-serif;font-weight:900;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.8px;color:#fff;text-wrap:balance;}
+.tm-t>p{margin:18px 0 28px;color:#c9d3e6;font-size:18px;line-height:1.6;max-width:36ch;}
+.tm-btn{display:inline-block;background:var(--gold);color:var(--navy);font-family:'Nunito',sans-serif;font-weight:900;font-size:16px;padding:14px 26px;border-radius:14px;text-decoration:none;}
+.tm-btn:hover{background:var(--gold2);}
+.tm-g{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.tm-card{background:#fff;color:var(--navy);border-radius:24px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;}
+.tm-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;filter:grayscale(1);}
+.tm-b{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1;}
+.tm-b h3{font-family:'Nunito',sans-serif;font-weight:900;font-size:22px;line-height:1.2;}
+.tm-r{color:#8a6412;font-weight:800;font-size:15px;margin:3px 0 10px;}
+.tm-d{color:#475569;font-size:15.5px;line-height:1.55;}
+.tm-l{margin-top:auto;padding-top:14px;font-weight:800;font-size:15px;}
+.tm-card:hover .tm-l{text-decoration:underline;}
+.tm a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;}
+@media(max-width:900px){.tm{padding:64px 0;}.tm-in{grid-template-columns:1fr;gap:34px;}.tm-t>p{max-width:none;}}
+@media(max-width:460px){.tm-g{gap:12px;}.tm-b{padding:14px 14px 16px;}.tm-b h3{font-size:18px;}.tm-r{font-size:13.5px;}.tm-d{font-size:14px;}}
+.kx h2,.kp h2{letter-spacing:-.5px;}
 .kp-bleu h3{color:#fff;}
 .kp-chips > span > span{all:unset;}
 /* les <span data-lang> ajoutés prennent le style de leur parent */
-.kx [data-lang].show,.kp [data-lang].show,.founder-strip [data-lang].show{all:unset;}
+.kx [data-lang].show,.kp [data-lang].show,.tm [data-lang].show{all:unset;}
 
 .shots{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;}
 .shot{margin:0;text-align:center;}
@@ -506,6 +514,27 @@
         <div data-lang="fr"><h3>Avance, guidé</h3><p>IA, carte des services, guides — plus jamais seul, où que tu sois.</p></div>
         <div data-lang="es"><h3>Avanza, guiado</h3><p>IA, mapa de servicios, guías — nunca más solo, donde sea.</p></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="tm" id="team">
+  <div class="wrap tm-in">
+    <div class="tm-t">
+      <h2><span data-lang="en">The people behind Kuabo</span><span data-lang="fr">L'équipe derrière Kuabo</span><span data-lang="es">El equipo detrás de Kuabo</span></h2>
+      <p><span data-lang="en">Kuabo began with a founder who had to start again in another country. Today we build it for everyone who does the same.</span><span data-lang="fr">Kuabo est né d'un fondateur qui a dû recommencer sa vie dans un autre pays. Aujourd'hui, nous le construisons pour tous ceux qui font pareil.</span><span data-lang="es">Kuabo nació de un fundador que tuvo que empezar de nuevo en otro país. Hoy lo creamos para todos los que hacen lo mismo.</span></p>
+      <a class="tm-btn" href="/team"><span data-lang="en">Meet the team</span><span data-lang="fr">Découvrir l'équipe</span><span data-lang="es">Conocer al equipo</span></a>
+    </div>
+    <div class="tm-g">
+      <a class="tm-card" href="/founder">
+        <img src="/founder/stephane-adannou-2026.jpg" alt="Stéphane Adannou, founder and CEO of Kuabo" width="600" height="600" loading="lazy"/>
+        <div class="tm-b"><h3>Stéphane Adannou</h3><p class="tm-r"><span data-lang="en">Founder and CEO</span><span data-lang="fr">Fondateur et CEO</span><span data-lang="es">Fundador y CEO</span></p><p class="tm-d"><span data-lang="en">Born in Bénin, he designed and coded Kuabo and Kua himself.</span><span data-lang="fr">Né au Bénin, il a conçu et codé Kuabo et Kua lui-même.</span><span data-lang="es">Nacido en Benín, diseñó y programó Kuabo y Kua él mismo.</span></p><p class="tm-l"><span data-lang="en">Full story →</span><span data-lang="fr">Son parcours →</span><span data-lang="es">Su trayectoria →</span></p></div>
+      </a>
+      <a class="tm-card" href="/gabriela-uebbing">
+        <img src="/gabriela-uebbing/gabriela-uebbing.jpg" alt="Gabriela Uebbing, co-founder and COO of Kuabo" width="600" height="600" loading="lazy"/>
+        <div class="tm-b"><h3>Gabriela Uebbing</h3><p class="tm-r"><span data-lang="en">Co-founder and COO</span><span data-lang="fr">Cofondatrice et COO</span><span data-lang="es">Cofundadora y COO</span></p><p class="tm-d"><span data-lang="en">She leads partners, sponsors, events and community.</span><span data-lang="fr">Elle dirige les partenaires, les sponsors, les événements et la communauté.</span><span data-lang="es">Dirige los socios, los patrocinadores, los eventos y la comunidad.</span></p><p class="tm-l"><span data-lang="en">Full story →</span><span data-lang="fr">Son parcours →</span><span data-lang="es">Su trayectoria →</span></p></div>
+      </a>
     </div>
   </div>
 </section>
@@ -855,20 +884,6 @@
     <div class="kp-cta"><a class="kp-b1" href="https://partners.kuabo.co" target="_blank" rel="noopener" id="kpB1"><span data-lang="en">Become a partner →</span><span data-lang="fr">Devenir partenaire →</span><span data-lang="es">Ser socio →</span></a><a class="kp-b2" href="https://apps.apple.com/app/id6815081432" target="_blank" rel="noopener" id="kpB2"><span data-lang="en">📱 Download Kuabo Partner</span><span data-lang="fr">📱 Télécharger Kuabo Partner</span><span data-lang="es">📱 Descargar Kuabo Partner</span></a></div>
   </div>
 </section>
-
-<!-- FONDATEUR -->
-<section class="founder-strip">
-  <div class="fs-inner">
-    <a href="/founder" style="flex:none;"><img class="fs-photo" src="/founder/stephane-adannou-2026.jpg" alt="Stéphane Adannou, founder of Kuabo" width="150" height="150"/></a>
-    <div class="fs-text">
-      <div class="fs-eyebrow" id="fsEyebrow"><span data-lang="en">Behind Kuabo</span><span data-lang="fr">Derrière Kuabo</span><span data-lang="es">Detrás de Kuabo</span></div>
-      <h2 class="fs-h2" id="fsH2"><span data-lang="en">The people behind Kuabo. A mission for 281M movers.</span><span data-lang="fr">L'équipe derrière Kuabo. Une mission pour 281M de movers.</span><span data-lang="es">El equipo detrás de Kuabo. Una misión para 281M de movers.</span></h2>
-      <p class="fs-p" id="fsP"><span data-lang="en">Stéphane Adannou, born in Bénin, designed and coded Kuabo from the first line to the App Store. Gabriela Uebbing, co-founder, leads operations and growth.</span><span data-lang="fr">Stéphane Adannou, né au Bénin, a conçu et codé Kuabo de la première ligne jusqu'à l'App Store. Gabriela Uebbing, cofondatrice, dirige les opérations et la croissance.</span><span data-lang="es">Stéphane Adannou, nacido en Benín, diseñó y programó Kuabo desde la primera línea hasta la App Store. Gabriela Uebbing, cofundadora, dirige las operaciones y el crecimiento.</span></p>
-      <a class="fs-link" href="/team" id="fsLink"><span data-lang="en">Meet the team →</span><span data-lang="fr">Découvrir l'équipe →</span><span data-lang="es">Conoce al equipo →</span></a>
-    </div>
-  </div>
-</section>
-
 
 <section class="s alt">
   <div class="wrap">
