@@ -285,24 +285,31 @@
 
 @media(max-width:860px){.kx-in{grid-template-columns:1fr;gap:40px;}.kx-six{grid-template-columns:1fr;}.kx{padding:60px 18px;}.kx-scene{height:620px;max-width:380px;width:100%;margin:0 auto;}.kx-ph.p2{display:none;}.kx-ph.p1{left:50%;right:auto;top:0;transform:translateX(-50%);}.kx-notif{left:0;top:auto;bottom:20px;}.kx-rond{right:0;bottom:0;width:150px;height:150px;}}
 @media(max-width:860px){.kp-et,.kp-duo{grid-template-columns:1fr;}.kp{padding:60px 18px;}}
-.tm{background:var(--navy);color:#fff;padding:88px 0;}
-.tm-in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:56px;align-items:center;}
-.tm h2{font-family:'Nunito',sans-serif;font-weight:900;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.8px;color:#fff;text-wrap:balance;}
-.tm-t>p{margin:18px 0 28px;color:#c9d3e6;font-size:18px;line-height:1.6;max-width:36ch;}
-.tm-btn{display:inline-block;background:var(--gold);color:var(--navy);font-family:'Nunito',sans-serif;font-weight:900;font-size:16px;padding:14px 26px;border-radius:14px;text-decoration:none;}
-.tm-btn:hover{background:var(--gold2);}
-.tm-g{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-.tm-card{background:#fff;color:var(--navy);border-radius:24px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;}
-.tm-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;filter:grayscale(1);}
-.tm-b{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1;}
-.tm-b h3{font-family:'Nunito',sans-serif;font-weight:900;font-size:22px;line-height:1.2;}
-.tm-r{color:#8a6412;font-weight:800;font-size:15px;margin:3px 0 10px;}
-.tm-d{color:#475569;font-size:15.5px;line-height:1.55;}
-.tm-l{margin-top:auto;padding-top:14px;font-weight:800;font-size:15px;}
-.tm-card:hover .tm-l{text-decoration:underline;}
-.tm a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;}
-@media(max-width:900px){.tm{padding:64px 0;}.tm-in{grid-template-columns:1fr;gap:34px;}.tm-t>p{max-width:none;}}
-@media(max-width:460px){.tm-g{gap:12px;}.tm-b{padding:14px 14px 16px;}.tm-b h3{font-size:18px;}.tm-r{font-size:13.5px;}.tm-d{font-size:14px;}}
+.tA{background:#fbf6ea;padding:68px 0;text-align:center;}.tA h2{font-family:'Nunito',sans-serif;font-weight:900;font-size:clamp(28px,3.6vw,42px);line-height:1.1;letter-spacing:-.5px;color:var(--navy);}
+.tA-p{font-size:18px;color:#475569;margin:8px 0 28px;}
+.tA-duo{display:grid;grid-template-columns:1fr 1fr;border-radius:30px;overflow:hidden;background:#d4d4d4;max-width:780px;margin:auto;}
+.tA-duo a{position:relative;display:block;color:#fff;text-decoration:none;}.tA-duo a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px;}
+.tA-duo img{display:block;width:100%;aspect-ratio:1/1.05;object-fit:cover;object-position:50% 12%;filter:grayscale(1) contrast(1.03);}
+.tA-duo a::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(11,21,38,.88));}
+.tA-n{position:absolute;z-index:1;left:22px;right:10px;bottom:19px;text-align:left;}.tA-n b{display:block;font:900 24px/1.15 'Nunito',sans-serif;}.tA-n i{font-style:normal;font-weight:700;color:var(--gold2);font-size:15.5px;}
+@media(max-width:560px){.tA{padding:48px 0;}.tA-duo{border-radius:24px;}.tA-duo img{aspect-ratio:3/4.3;}.tA-n{left:11px;right:6px;bottom:10px;}.tA-n b{font-size:15.5px;}.tA-n i{font-size:12px;}}
+.mk{background:#fff;padding:88px 0;}
+.mk-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center;}
+.mk-art{position:relative;display:grid;place-items:center;min-height:500px;}
+.mk-art video{width:min(100%,430px);display:block;mix-blend-mode:multiply;}
+.mk-b{position:absolute;margin:0;max-width:250px;padding:12px 17px;border-radius:20px;font-size:15.5px;line-height:1.4;font-weight:700;}
+.mk-b1{top:16px;right:0;background:var(--navy);color:#fff;border-bottom-right-radius:6px;}
+.mk-b2{bottom:14px;left:0;background:#fbf1d8;color:var(--navy);border-bottom-left-radius:6px;}
+.mk h2{font-family:'Nunito',sans-serif;font-weight:900;font-size:clamp(32px,4.2vw,48px);line-height:1.06;letter-spacing:-1px;color:var(--navy);text-wrap:balance;}
+.mk-p{margin:16px 0 26px;color:#475569;font-size:18px;line-height:1.6;max-width:54ch;}
+.mk-l{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:22px 28px;}
+.mk-l svg{width:28px;height:28px;color:#a87612;margin-bottom:6px;}
+.mk-l b{font-family:'Nunito',sans-serif;font-weight:900;font-size:17px;color:var(--navy);}
+.mk-l p{margin:3px 0 0;color:#475569;font-size:15.5px;line-height:1.5;}
+.mk-btn{display:inline-block;margin-top:30px;background:var(--navy);color:#fff;font-family:'Nunito',sans-serif;font-weight:900;font-size:16px;padding:14px 28px;border-radius:999px;text-decoration:none;}
+.mk-btn:hover{background:var(--navy2);}.mk a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+@media(max-width:900px){.mk{padding:60px 0;}.mk-in{grid-template-columns:1fr;gap:28px;}.mk-art{min-height:430px;}.mk-art video{width:min(84%,360px);}}
+@media(max-width:460px){.mk-l{grid-template-columns:1fr;gap:18px;}.mk-l li{display:grid;grid-template-columns:40px 1fr;}.mk-b{max-width:200px;font-size:14px;}}
 .kx h2,.kp h2{letter-spacing:-.5px;}
 .kp-bleu h3{color:#fff;}
 .kp-chips > span > span{all:unset;}
@@ -441,50 +448,22 @@
 </section>
 
 <!-- MEET KUA -->
-<section class="s" id="kua">
-  <div class="wrap">
-    <div class="meet">
-      <div class="meet-art reveal">
-        <img src="/kua.png" alt="Kua, the Kuabo mascot"/>
-        <lottie-player class="ma1" src="/lottie/akwe-coin.json" autoplay loop></lottie-player>
-        <lottie-player class="ma2" src="/lottie/success-check.json" autoplay loop></lottie-player>
-      </div>
-      <div class="meet-txt reveal">
-        <span class="s-tag" data-lang="en">Meet Kua</span><span class="s-tag" data-lang="fr">Voici Kua</span><span class="s-tag" data-lang="es">Te presentamos a Kua</span>
-        <div data-lang="en">
-          <h2>Say hi to <span class="g">Kua</span>, your guide 🦉</h2>
-          <p style="font-size:17px;color:var(--muted);font-weight:600;">Kua is the wise owl who walks every step with you — the friend who never sleeps. Kua knows your visa, your dates and your country, and turns the chaos of moving into a clear, calm path.</p>
-          <ul class="meet-feats">
-            <li><span class="e">⏰</span><span>Wakes you up for every deadline — SSN, bank, taxes, ID — at the right time, in your timezone.</span></li>
-            <li><span class="e">🔔</span><span>Sends smart notifications &amp; emails so you never miss a critical step.</span></li>
-            <li><span class="e">🤖</span><span>Answers any question 24/7 in your language — like a friend who's done it before.</span></li>
-            <li><span class="e">🎁</span><span>Celebrates your wins and rewards you with Akwɛ along the way.</span></li>
-          </ul>
-          <div class="kua-says">"You're not alone anymore. Tell me where you're going — I'll prepare everything." — Kua</div>
-        </div>
-        <div data-lang="fr">
-          <h2>Dis bonjour à <span class="g">Kua</span>, ton guide 🦉</h2>
-          <p style="font-size:17px;color:var(--muted);font-weight:600;">Kua, c'est le hibou sage qui t'accompagne à chaque étape — l'ami qui ne dort jamais. Kua connaît ton visa, tes dates et ton pays, et transforme le chaos du départ en un chemin clair et serein.</p>
-          <ul class="meet-feats">
-            <li><span class="e">⏰</span><span>Te réveille pour chaque deadline — SSN, banque, impôts, papiers — au bon moment, dans ton fuseau horaire.</span></li>
-            <li><span class="e">🔔</span><span>Envoie des notifications &amp; emails intelligents pour ne jamais rater une étape clé.</span></li>
-            <li><span class="e">🤖</span><span>Répond à toutes tes questions 24h/24 dans ta langue — comme un ami qui est déjà passé par là.</span></li>
-            <li><span class="e">🎁</span><span>Célèbre tes victoires et te récompense en Akwɛ au fil du parcours.</span></li>
-          </ul>
-          <div class="kua-says">« Tu n'es plus seul. Dis-moi où tu vas — je prépare tout. » — Kua</div>
-        </div>
-        <div data-lang="es">
-          <h2>Saluda a <span class="g">Kua</span>, tu guía 🦉</h2>
-          <p style="font-size:17px;color:var(--muted);font-weight:600;">Kua es el búho sabio que te acompaña en cada paso — el amigo que nunca duerme. Kua conoce tu visa, tus fechas y tu país, y convierte el caos de mudarte en un camino claro y tranquilo.</p>
-          <ul class="meet-feats">
-            <li><span class="e">⏰</span><span>Te avisa de cada plazo — SSN, banco, impuestos, documentos — en el momento justo, en tu zona horaria.</span></li>
-            <li><span class="e">🔔</span><span>Envía notificaciones y correos inteligentes para que nunca pierdas un paso clave.</span></li>
-            <li><span class="e">🤖</span><span>Responde cualquier pregunta 24/7 en tu idioma — como un amigo que ya pasó por esto.</span></li>
-            <li><span class="e">🎁</span><span>Celebra tus logros y te recompensa con Akwɛ en el camino.</span></li>
-          </ul>
-          <div class="kua-says">«Ya no estás solo. Dime adónde vas — yo lo preparo todo.» — Kua</div>
-        </div>
-      </div>
+<section class="mk" id="kua">
+  <div class="wrap mk-in">
+    <div class="mk-art"><video src="/kua-app/kua-listens.mp4" poster="/kua-app/kua-official.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Kua"></video>
+      <p class="mk-b mk-b1"><span data-lang="en">Where is my sister's plane?</span><span data-lang="fr">Où est l'avion de ma sœur ?</span><span data-lang="es">¿Dónde está el avión de mi hermana?</span></p>
+      <p class="mk-b mk-b2"><span data-lang="en">It lands at 6:12 PM. I will tell you when it is on the ground.</span><span data-lang="fr">Il se pose à 18 h 12. Je vous préviens dès qu'il est au sol.</span><span data-lang="es">Aterriza a las 18:12. Le aviso en cuanto esté en tierra.</span></p>
+    </div>
+    <div class="mk-t">
+      <h2><span data-lang="en">Meet Kua. You are not alone anymore.</span><span data-lang="fr">Voici Kua. Vous n'êtes plus seul.</span><span data-lang="es">Le presentamos a Kua. Ya no está solo.</span></h2>
+      <p class="mk-p"><span data-lang="en">Kua is Kuabo's AI agent. Write to him or call him, in English, French or Spanish. He answers, he remembers, and he does nothing without your yes.</span><span data-lang="fr">Kua est l'agent IA de Kuabo. Écrivez-lui ou appelez-le, en français, en anglais ou en espagnol. Il répond, il se souvient, et il ne fait rien sans votre oui.</span><span data-lang="es">Kua es el agente de IA de Kuabo. Escríbale o llámelo, en español, francés o inglés. Responde, recuerda y no hace nada sin su sí.</span></p>
+      <ul class="mk-l">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6M14 3v4h4"/></svg><div><b><span data-lang="en">A letter you do not understand</span><span data-lang="fr">Une lettre que vous ne comprenez pas</span><span data-lang="es">Una carta que no entiende</span></b><p><span data-lang="en">Send a photo. Kua explains it in your language.</span><span data-lang="fr">Envoyez une photo. Kua l'explique dans votre langue.</span><span data-lang="es">Envíe una foto. Kua la explica en su idioma.</span></p></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l18-8-6 16-3-7z"/></svg><div><b><span data-lang="en">A flight to follow</span><span data-lang="fr">Un vol à suivre</span><span data-lang="es">Un vuelo que seguir</span></b><p><span data-lang="en">Give the number. Kua tells you about delays and landing.</span><span data-lang="fr">Donnez le numéro. Kua vous dit les retards et l'atterrissage.</span><span data-lang="es">Dé el número. Kua le avisa de retrasos y aterrizaje.</span></p></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg><div><b><span data-lang="en">A strange message</span><span data-lang="fr">Un message bizarre</span><span data-lang="es">Un mensaje extraño</span></b><p><span data-lang="en">Kua tells you if it looks like a scam, and what to do.</span><span data-lang="fr">Kua vous dit si cela ressemble à une arnaque, et quoi faire.</span><span data-lang="es">Kua le dice si parece una estafa y qué hacer.</span></p></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0 1 12 0v6l2 1H4zM10 21h4"/></svg><div><b><span data-lang="en">A date you must not miss</span><span data-lang="fr">Une date à ne pas rater</span><span data-lang="es">Una fecha que no puede olvidar</span></b><p><span data-lang="en">Say it once. Kua reminds you on time.</span><span data-lang="fr">Dites-la une fois. Kua vous la rappelle à temps.</span><span data-lang="es">Dígala una vez. Kua se la recuerda a tiempo.</span></p></div></li>
+      </ul>
+      <a class="mk-btn" href="https://kua.kuabo.co"><span data-lang="en">Discover Kua</span><span data-lang="fr">Découvrir Kua</span><span data-lang="es">Descubrir Kua</span></a>
     </div>
   </div>
 </section>
@@ -519,25 +498,11 @@
 </section>
 
 <!-- TEAM -->
-<section class="tm" id="team">
-  <div class="wrap tm-in">
-    <div class="tm-t">
-      <h2><span data-lang="en">The people behind Kuabo</span><span data-lang="fr">L'équipe derrière Kuabo</span><span data-lang="es">El equipo detrás de Kuabo</span></h2>
-      <p><span data-lang="en">Kuabo began with a founder who had to start again in another country. Today we build it for everyone who does the same.</span><span data-lang="fr">Kuabo est né d'un fondateur qui a dû recommencer sa vie dans un autre pays. Aujourd'hui, nous le construisons pour tous ceux qui font pareil.</span><span data-lang="es">Kuabo nació de un fundador que tuvo que empezar de nuevo en otro país. Hoy lo creamos para todos los que hacen lo mismo.</span></p>
-      <a class="tm-btn" href="/team"><span data-lang="en">Meet the team</span><span data-lang="fr">Découvrir l'équipe</span><span data-lang="es">Conocer al equipo</span></a>
-    </div>
-    <div class="tm-g">
-      <a class="tm-card" href="/founder">
-        <img src="/founder/stephane-adannou-2026.jpg" alt="Stéphane Adannou, founder and CEO of Kuabo" width="600" height="600" loading="lazy"/>
-        <div class="tm-b"><h3>Stéphane Adannou</h3><p class="tm-r"><span data-lang="en">Founder and CEO</span><span data-lang="fr">Fondateur et CEO</span><span data-lang="es">Fundador y CEO</span></p><p class="tm-d"><span data-lang="en">Born in Bénin, he designed and coded Kuabo and Kua himself.</span><span data-lang="fr">Né au Bénin, il a conçu et codé Kuabo et Kua lui-même.</span><span data-lang="es">Nacido en Benín, diseñó y programó Kuabo y Kua él mismo.</span></p><p class="tm-l"><span data-lang="en">Full story →</span><span data-lang="fr">Son parcours →</span><span data-lang="es">Su trayectoria →</span></p></div>
-      </a>
-      <a class="tm-card" href="/gabriela-uebbing">
-        <img src="/gabriela-uebbing/gabriela-uebbing.jpg" alt="Gabriela Uebbing, co-founder and COO of Kuabo" width="600" height="600" loading="lazy"/>
-        <div class="tm-b"><h3>Gabriela Uebbing</h3><p class="tm-r"><span data-lang="en">Co-founder and COO</span><span data-lang="fr">Cofondatrice et COO</span><span data-lang="es">Cofundadora y COO</span></p><p class="tm-d"><span data-lang="en">She leads partners, sponsors, events and community.</span><span data-lang="fr">Elle dirige les partenaires, les sponsors, les événements et la communauté.</span><span data-lang="es">Dirige los socios, los patrocinadores, los eventos y la comunidad.</span></p><p class="tm-l"><span data-lang="en">Full story →</span><span data-lang="fr">Son parcours →</span><span data-lang="es">Su trayectoria →</span></p></div>
-      </a>
-    </div>
-  </div>
-</section>
+<section class="tA" id="team"><div class="wrap">
+  <h2><span data-lang="en">Two people, one promise</span><span data-lang="fr">Deux personnes, une promesse</span><span data-lang="es">Dos personas, una promesa</span></h2>
+  <p class="tA-p"><span data-lang="en">No one should start a new life alone.</span><span data-lang="fr">Personne ne devrait commencer une nouvelle vie seul.</span><span data-lang="es">Nadie debería empezar una nueva vida solo.</span></p>
+  <div class="tA-duo"><a href="/founder"><img src="/founder/stephane-adannou-2026.jpg" alt="Stéphane Adannou" loading="lazy"><span class="tA-n"><b>Stéphane Adannou</b><i><span data-lang="en">Founder and CEO</span><span data-lang="fr">Fondateur et CEO</span><span data-lang="es">Fundador y CEO</span></i></span></a><a href="/gabriela-uebbing"><img src="/gabriela-uebbing/gabriela-uebbing.jpg" alt="Gabriela Uebbing" loading="lazy"><span class="tA-n"><b>Gabriela Uebbing</b><i><span data-lang="en">Co-founder and COO</span><span data-lang="fr">Cofondatrice et COO</span><span data-lang="es">Cofundadora y COO</span></i></span></a></div>
+</div></section>
 
 <!-- FEATURES -->
 <section class="s" id="features">
