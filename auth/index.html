@@ -77,7 +77,7 @@
       <div id="verify-ok" class="hidden">
         <div class="icon">✅</div>
         <h1 id="t-vok-title">Email confirmé !</h1>
-        <p id="t-vok-body">Ton compte est activé. Retourne dans l'app Kuabo et connecte-toi.</p>
+        <p id="t-vok-body">Votre compte est activé. Retournez dans l'app Kuabo et connectez-vous.</p>
       </div>
 
       <!-- RESET FORM -->
@@ -90,7 +90,7 @@
           <input id="pw" type="password" autocomplete="new-password" minlength="6">
         </div>
         <div class="field">
-          <label id="t-rf-label2">Confirme le mot de passe</label>
+          <label id="t-rf-label2">Confirmez le mot de passe</label>
           <input id="pw2" type="password" autocomplete="new-password" minlength="6">
         </div>
         <div class="err" id="rf-err"></div>
@@ -101,14 +101,14 @@
       <div id="reset-ok" class="hidden">
         <div class="icon">✅</div>
         <h1 id="t-rok-title">Mot de passe modifié !</h1>
-        <p id="t-rok-body">Retourne dans l'app Kuabo et connecte-toi avec ton nouveau mot de passe.</p>
+        <p id="t-rok-body">Retournez dans l'app Kuabo et connectez-vous avec votre nouveau mot de passe.</p>
       </div>
 
       <!-- ERROR -->
       <div id="error" class="hidden">
         <div class="icon">⚠️</div>
         <h1 id="t-e-title">Lien invalide ou expiré</h1>
-        <p id="t-e-body">Ce lien n'est plus valable. Ouvre l'app Kuabo et demande un nouvel email.</p>
+        <p id="t-e-body">Ce lien n'est plus valable. Ouvrez l'app Kuabo et demandez un nouvel email.</p>
       </div>
 
     </div>
@@ -127,11 +127,11 @@
   var I18N = {
     fr: {
       loading:"Vérification en cours…",
-      vokTitle:"Email confirmé !", vokBody:"Ton compte est activé. Retourne dans l'app Kuabo et connecte-toi.",
+      vokTitle:"Email confirmé !", vokBody:"Votre compte est activé. Retournez dans l'app Kuabo et connectez-vous.",
       rfTitle:"Nouveau mot de passe", rfBody:function(e){return "Pour le compte "+e;},
-      rfLabel:"Nouveau mot de passe", rfLabel2:"Confirme le mot de passe", rfBtn:"Réinitialiser",
-      rokTitle:"Mot de passe modifié !", rokBody:"Retourne dans l'app Kuabo et connecte-toi avec ton nouveau mot de passe.",
-      eTitle:"Lien invalide ou expiré", eBody:"Ce lien n'est plus valable. Ouvre l'app Kuabo et demande un nouvel email.",
+      rfLabel:"Nouveau mot de passe", rfLabel2:"Confirmez le mot de passe", rfBtn:"Réinitialiser",
+      rokTitle:"Mot de passe modifié !", rokBody:"Retournez dans l'app Kuabo et connectez-vous avec votre nouveau mot de passe.",
+      eTitle:"Lien invalide ou expiré", eBody:"Ce lien n'est plus valable. Ouvrez l'app Kuabo et demandez un nouvel email.",
       errShort:"6 caractères minimum.", errMatch:"Les mots de passe ne correspondent pas.", working:"…"
     },
     en: {
@@ -145,11 +145,11 @@
     },
     es: {
       loading:"Verificando…",
-      vokTitle:"¡Email confirmado!", vokBody:"Tu cuenta está activada. Vuelve a la app Kuabo e inicia sesión.",
+      vokTitle:"¡Email confirmado!", vokBody:"Su cuenta está activada. Vuelva a la app Kuabo e inicie sesión.",
       rfTitle:"Nueva contraseña", rfBody:function(e){return "Para la cuenta "+e;},
-      rfLabel:"Nueva contraseña", rfLabel2:"Confirma la contraseña", rfBtn:"Restablecer",
-      rokTitle:"¡Contraseña cambiada!", rokBody:"Vuelve a la app Kuabo e inicia sesión con tu nueva contraseña.",
-      eTitle:"Enlace inválido o expirado", eBody:"Este enlace ya no es válido. Abre la app Kuabo y pide un nuevo email.",
+      rfLabel:"Nueva contraseña", rfLabel2:"Confirme la contraseña", rfBtn:"Restablecer",
+      rokTitle:"¡Contraseña cambiada!", rokBody:"Vuelva a la app Kuabo e inicie sesión con su nueva contraseña.",
+      eTitle:"Enlace inválido o expirado", eBody:"Este enlace ya no es válido. Abra la app Kuabo y pida un nuevo email.",
       errShort:"Mínimo 6 caracteres.", errMatch:"Las contraseñas no coinciden.", working:"…"
     }
   };
