@@ -1,7 +1,7 @@
 {
-  "name": "Kuabo — #1 App for Global Movers",
+  "name": "Kuabo — The app for Global Movers",
   "short_name": "Kuabo",
-  "description": "The #1 app to guide your travel & settlement worldwide. Free forever.",
+  "description": "The app to guide your travel & settlement worldwide. Free to start.",
   "id": "/?source=pwa",
   "start_url": "/",
   "scope": "/",
@@ -44,7 +44,7 @@
       "sizes": "1200x630",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Kuabo — The #1 app for Global Movers worldwide"
+      "label": "Kuabo — The app for Global Movers worldwide"
     }
   ]
 }
